@@ -1,7 +1,12 @@
 {
   "expo": {
+<<<<<<< HEAD
     "name": "Hieu",
     "slug": "Hieu",
+=======
+    "name": "cong",
+    "slug": "cong",
+>>>>>>> ae17e3022b5dfa6c27427346435828fbff481c4c
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
